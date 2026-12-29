@@ -1,0 +1,51 @@
+:root {
+  --app-font: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --bg-main: #f7f4f4;
+  --panel: #ffffff;
+  --panel-soft: #f4f1f1;
+  --text-main: #1a1617;
+  --text-muted: #665f60;
+  --line: #e5e0e1;
+  --blue: #e82329;
+  --blue-dark: #231f20;
+  --purple: #b9191e;
+  --teal: #f05a5f;
+  --success: #231f20;
+  --warning: #595153;
+  --danger: #e82329;
+  --mdb-primary: #e82329;
+  --mdb-primary-rgb: 232, 35, 41;
+  --mdb-font-roboto: var(--app-font);
+  --shadow: 0 24px 60px rgba(28, 12, 16, 0.12);
+}
+
+input[type="checkbox"] {
+  accent-color: #e82329;
+}
+
+.btn-danger,
+.btn-primary {
+  background: linear-gradient(135deg, #e82329, #b9191e);
+  border-color: #b9191e;
+  box-shadow: 0 10px 20px rgba(232, 35, 41, 0.22);
+  font-family: var(--app-font);
+}
+
+.btn-danger:hover,
+.btn-primary:hover {
+  background: linear-gradient(135deg, #c91c22, #8e1318);
+  border-color: #8e1318;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { min-height: 100%; }
+body {
+  margin: 0;
+  font-family: var(--app-font);
+  color: var(--text-main);
+  background: linear-gradient(180deg, #f5f4f4 0%, #fcfafa 100%);
+}
+button, input, select, textarea, h1, h2, h3, h4, h5, h6, p, a, label, th, td, small, strong, table {
+  font-family: var(--app-font);
+}
+

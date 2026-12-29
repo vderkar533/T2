@@ -1,0 +1,96 @@
+@media (max-width: 1180px) {
+  .admin-main-grid,
+  .hero-panel,
+  .site-hero-card,
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+  .sticky-panel { position: static; }
+}
+
+@media (max-width: 920px) {
+  .login-shell,
+  .admin-shell,
+  .user-shell {
+    grid-template-columns: 1fr;
+  }
+  .admin-sidebar,
+  .user-sidebar {
+    width: 100% !important;
+    border-radius: 0 0 24px 24px;
+  }
+}
+
+@media (max-width: 720px) {
+  .login-left-panel,
+  .login-right-panel,
+  .admin-content { padding: 20px; }
+  .login-card,
+  .surface-card { padding: 20px; }
+  .hero-stat-grid,
+  .analytics-kpi-grid,
+  .analytics-kpi-grid.compact,
+  .analytics-compact-grid,
+  .site-summary-strip,
+  .user-site-grid,
+  .user-ticket-form,
+  .user-profile-grid,
+  .user-ticket-meta-grid,
+  .service-overview-grid,
+  .service-select-grid,
+  .site-button-row,
+  .catalog-management-grid,
+  .catalog-preview-grid,
+  .catalog-service-selector-grid,
+  .filter-grid,
+  .service-form-grid,
+  .registration-code-grid,
+  .service-filter-row,
+  .status-grid {
+    grid-template-columns: 1fr;
+  }
+  .catalog-service-limit-row.uniform .primary-action.slim {
+    width: 100%;
+  }
+  .combination-row {
+    grid-template-columns: 1fr;
+  }
+  .admin-topbar,
+  .admin-topbar-left,
+  .admin-topbar-meta,
+  .topbar-search,
+  .user-ticket-card-head,
+  .delete-person-card,
+  .ticket-row,
+  .ticket-row-meta,
+  .sidebar-brand,
+  .sidebar-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .detail-row {
+    flex-direction: column;
+  }
+  .detail-row strong {
+    text-align: left;
+    max-width: 100%;
+  }
+  .screen-alert-stack {
+    left: 16px;
+    right: 16px;
+    transform: translateY(-50%);
+    width: auto;
+  }
+  .admin-topbar {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+  .admin-topbar-left,
+  .admin-topbar-meta {
+    flex-wrap: wrap;
+  }
+  .admin-topbar-meta {
+    justify-content: flex-start;
+  }
+}
+

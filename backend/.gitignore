@@ -1,0 +1,8 @@
+node_modules/
+logs/
+uploads/
+.env
+.env.local
+.env.*.local
+scripts/__pycache__/
+*.log

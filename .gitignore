@@ -1,0 +1,18 @@
+# Dependencies & builds
+node_modules/
+frontend_react/build/
+frontend_react/.npm-cache/
+frontend_react/85
+
+# Secrets & local env
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend_react/.env
+
+# Logs & caches
+*.log
+backend/logs/
+__pycache__/
+*.pyc
